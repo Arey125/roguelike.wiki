@@ -9,3 +9,6 @@
 - farm dungeons with spells, artifacts, etc.
 - ending dungeons
 - ending related dungeons (necessary and ending influencing)
+
+## Main character
+- 
