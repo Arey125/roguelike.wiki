@@ -11,9 +11,13 @@
 - ending related dungeons (necessary and ending influencing)
 
 ## Main character
-- Spells from element combinations
-- Huge variety of elements
+- spells from element combinations
+- huge variety of elements
+- ability to combine element XP to get another element XP
+- character tree, elemental trees
+- some of the elements can be not available for the player in exact run
 
-## Enemies
+## Entities
 - 3 types: melee, shooters, casters
-- Variants of the same mob
+- variants of the same entity (AI mostly)
+- Peaceful, neutral, hostile
