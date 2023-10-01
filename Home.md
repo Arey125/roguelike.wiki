@@ -13,8 +13,8 @@
 ## Main character
 - spells from element combinations
 - huge variety of elements
-- ability to combine element XP to get another element XP
 - character tree, elemental trees
+- ability to combine element XP to get another element XP
 - some of the elements can be not available for the player in exact run
 
 ## Entities
