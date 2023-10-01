@@ -12,4 +12,7 @@
 
 ## Main character
 - Spells from element combinations
-- A lot of elements
+- Huge variety of elements
+
+## Enemies
+- 3 types: melee, shooters, casters
