@@ -16,3 +16,4 @@
 
 ## Enemies
 - 3 types: melee, shooters, casters
+- Variants of the same mob
