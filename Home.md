@@ -11,4 +11,5 @@
 - ending related dungeons (necessary and ending influencing)
 
 ## Main character
-- 
+- Spells from element combinations
+- A lot of elements
