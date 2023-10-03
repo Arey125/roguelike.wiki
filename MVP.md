@@ -15,4 +15,4 @@
 
 ## Basic UI
 - ability to open main menu and player upgrade page
-- buttons in main menu like "Resume" and "Quit" perform their functional correctly
+- buttons in main menu like "Resume" and "Quit" perform their functionality correctly
