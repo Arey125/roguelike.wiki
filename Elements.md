@@ -4,6 +4,7 @@ Could be obtained only from corresponding mobs
 - Earth
 - Fire
 - Air
+- Lightning?
 
 # Basic compound elements
 Simple main element combinations
