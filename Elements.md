@@ -9,4 +9,3 @@ Could be obtained only from corresponding mobs
 Simple main element combinations
 - Frost: Water + Air
 - Lava: Earth + Fire
-- 
