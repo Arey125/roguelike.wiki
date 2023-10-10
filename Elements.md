@@ -7,6 +7,6 @@ Could be obtained only from corresponding mobs
 
 # Basic compound elements
 Simple main element combinations
-- Frost -- Water + Air
+- Frost - Water + Air
 - Lava
 - 
