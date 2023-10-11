@@ -19,5 +19,5 @@
 
 ## Entities
 - 3 types: melee, shooters, casters
-- variants of the same entity (AI mostly)
+- variants of the same entity (AI and appearance mostly)
 - Peaceful, neutral, hostile
