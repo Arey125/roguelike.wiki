@@ -16,3 +16,15 @@
 ## Basic UI
 - ability to open main menu and player upgrade page
 - buttons in main menu like "Resume" and "Quit" perform their functionality correctly
+
+## Basic map generation, rendering and physics
+- basic map generation
+- chunk implementation
+- infinite map size
+- physical interactions
+- basic rendering
+
+## Basic spell casting
+- projectile class
+- projectile spawning on mouse button click
+- projectile destruction on collision
