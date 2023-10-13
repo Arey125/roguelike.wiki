@@ -15,7 +15,7 @@
 
 ## Basic UI
 - ability to open main menu and player upgrade page
-- buttons in main menu like "Resume" and "Quit" perform their functionality correctly
+- buttons in main menu like "Resume", "Options" and "Quit" perform their functionality correctly
 
 ## Basic map generation, rendering and physics
 - basic map generation
