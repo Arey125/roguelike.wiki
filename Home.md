@@ -16,6 +16,7 @@
 - character tree, elemental trees
 - ability to combine element XP to get another element XP
 - some of the elements can be not available for the player in exact run
+- perks
 
 ## Entities
 - 3 types: melee, shooters, casters
