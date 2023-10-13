@@ -18,9 +18,9 @@
 - buttons in main menu like "Resume", "Settings" and "Quit" perform their functionality correctly
 
 ## Basic map generation, rendering and physics
-- basic map generation
 - chunk implementation
 - infinite map size
+- basic map generation
 - physical interactions
 - basic rendering
 
