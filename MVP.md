@@ -16,6 +16,7 @@
 ## Basic UI
 - ability to open main menu and player upgrade page
 - buttons in main menu like "Resume", "Settings" and "Quit" perform their functionality correctly
+- ui customization
 
 ## Basic map generation, rendering and physics
 - chunk implementation
